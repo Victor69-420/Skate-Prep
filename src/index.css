@@ -1,0 +1,140 @@
+:root {
+  --color-bg: #0E0E12;
+  --color-bg-elevated: #17171D;
+  --color-bg-card: #1E1E26;
+  --color-primary: #FF5A1F;
+  --color-primary-dark: #C94414;
+  --color-secondary: #2EC4B6;
+  --color-accent-yellow: #FFD23F;
+  --color-text: #F5F5F7;
+  --color-text-muted: #9A9AA5;
+  --color-text-faint: #5C5C66;
+  --color-border: #2A2A33;
+  --color-success: #3DDC84;
+  --color-danger: #FF4D4D;
+  --color-warmup: #FFD23F;
+  --color-stretch: #2EC4B6;
+  --color-strength: #FF5A1F;
+
+  --gradient-primary: linear-gradient(135deg, #FF5A1F, #C94414);
+  --gradient-stretch: linear-gradient(135deg, #2EC4B6, #1A8F84);
+  --gradient-warmup: linear-gradient(135deg, #FFD23F, #E0A800);
+  --gradient-strength: linear-gradient(135deg, #FF5A1F, #8F2A0C);
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+button, input {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+.page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  max-width: 480px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.btn-primary {
+  background: var(--gradient-primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-lg);
+  padding: 16px 24px;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+  width: 100%;
+}
+
+.btn-primary:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background: var(--color-bg-card);
+  color: var(--color-text-muted);
+  border: none;
+  border-radius: var(--radius-lg);
+  padding: 14px 20px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.card {
+  background: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+}
+
+.input {
+  width: 100%;
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  color: var(--color-text);
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.input::placeholder {
+  color: var(--color-text-faint);
+}
+
+.badge {
+  display: inline-block;
+  background: var(--color-bg-card);
+  color: var(--color-secondary);
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 700;
+}
